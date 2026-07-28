@@ -112,7 +112,7 @@
         {
           "name": "Chicken Noodles",
           "desc": "",
-          "price": 90,
+          "price": 100,
           "minQty": 3
         }
       ]
@@ -137,7 +137,7 @@
         {
           "name": "Egg Gravy",
           "desc": "",
-          "price": 50,
+          "price": 60,
           "minQty": 2
         },
         {
