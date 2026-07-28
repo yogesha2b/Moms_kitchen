@@ -40,7 +40,7 @@
         {
           "name": "Poori (2 pcs)",
           "desc": "",
-          "price": 30,
+          "price": 40,
           "minQty": 3
         },
         {
@@ -52,7 +52,7 @@
         {
           "name": "Coconut Rice",
           "desc": "",
-          "price": 40,
+          "price": 50,
           "minQty": 3
         },
         {
@@ -64,7 +64,7 @@
         {
           "name": "Lemon Rice",
           "desc": "",
-          "price": 40,
+          "price": 50,
           "minQty": 3
         },
         {
@@ -82,7 +82,7 @@
         {
           "name": "Veg Briyani",
           "desc": "",
-          "price": 50,
+          "price": 60,
           "minQty": 3
         },
         {
@@ -172,15 +172,15 @@
           "minQty": 3
         },
         {
-          "name": "Egg Dosa (1 pc)",
+          "name": "Egg Dosa (2 pc)",
           "desc": "",
-          "price": 25,
+          "price": 50,
           "minQty": 3
         },
         {
           "name": "Poori (2 pcs)",
           "desc": "",
-          "price": 30,
+          "price": 40,
           "minQty": 3
         },
         {
@@ -197,39 +197,39 @@
       "sub": "",
       "items": [
         {
-          "name": "Chicken 65",
+          "name": "Chicken 65 (100 gm)",
+          "desc": "",
+          "price": 60,
+          "minQty": 3
+        },
+        {
+          "name": "Mushroom 65 (100 gm)",
+          "desc": "",
+          "price": 60,
+          "minQty": 3
+        },
+        {
+          "name": "Cauliflower 65 (100 gm)",
           "desc": "",
           "price": 50,
           "minQty": 3
         },
         {
-          "name": "Mushroom 65",
-          "desc": "",
-          "price": 50,
-          "minQty": 3
-        },
-        {
-          "name": "Cauliflower 65",
-          "desc": "",
-          "price": 50,
-          "minQty": 3
-        },
-        {
-          "name": "Meal Maker 65",
+          "name": "Meal Maker 65 (100 gm)",
           "desc": "",
           "price": 40,
           "minQty": 3
         },
         {
-          "name": "Omelette",
+          "name": "Omelette (1 pc)",
           "desc": "",
-          "price": 15,
+          "price": 20,
           "minQty": 3
         },
         {
           "name": "Full Boil (Egg)",
           "desc": "",
-          "price": 15,
+          "price": 20,
           "minQty": 3
         }
       ]
@@ -242,19 +242,19 @@
         {
           "name": "Chicken Biriyani",
           "desc": "",
-          "price": 90,
+          "price": 100,
           "minQty": 3
         },
         {
           "name": "Chilly Biriyani",
           "desc": "",
-          "price": 120,
+          "price": 130,
           "minQty": 3
         },
         {
           "name": "Chicken Biriyani + Egg",
           "desc": "",
-          "price": 100,
+          "price": 110,
           "minQty": 3
         }
       ]
