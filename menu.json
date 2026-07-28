@@ -57,8 +57,8 @@
         },
         {
           "name": "Curd Rice",
-          "desc": "",
-          "price": 40,
+          "desc": "Include sidedish",
+          "price": 50,
           "minQty": 3
         },
         {
@@ -106,7 +106,7 @@
         {
           "name": "Chicken Rice",
           "desc": "",
-          "price": 90,
+          "price": 100,
           "minQty": 3
         },
         {
